@@ -1,12 +1,13 @@
 {
-  "latestVersionCode": 27,
-  "latestVersionName": "1.31",
+  "latestVersionCode": 28,
+  "latestVersionName": "1.32",
   "minSupportedVersionCode": 21,
   "forceUpdate": false,
   "apkUrl": "https://github.com/naveenmathi/public-pages/releases/latest/download/naveenflix.apk",
   "changelog": "• Google Account Sign-In + TV QR Pairing\n• Cross-device Continue Watching & Subtitle Sync\n• Cloud-signed Fast Streams & R8 Hardening",
   "apiBaseUrl": "https://naveen-flix-api.vercel.app",
   "apiBackupUrls": [],
+  "tamilMvBaseUrl": "https://www.1tamilmv.fr",
   "maintenanceMode": false,
   "noticeMessage": ""
 }
