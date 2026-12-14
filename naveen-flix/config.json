@@ -1,10 +1,10 @@
 {
-  "latestVersionCode": 41,
-  "latestVersionName": "1.45",
+  "latestVersionCode": 42,
+  "latestVersionName": "1.46",
   "minSupportedVersionCode": 21,
   "forceUpdate": false,
   "apkUrl": "https://github.com/naveenmathi/public-pages/releases/latest/download/naveenflix.apk",
-  "changelog": "• Google Account Sign-In + TV QR Pairing\n• Cross-device Continue Watching & Subtitle Sync\n• Cloud-signed Fast Streams & R8 Hardening",
+  "changelog": "• Netflix-style Homepage & Landscape Active Card Previews\n• Full-screen Background Trailers with Swipe/D-Pad Reveal & Volume Mute/Unmute\n• Hotstar-style Transparent Player Controls & Drag Scrubbing\n• 2-Color Monochrome Icons & Pure Black Menus",
   "apiBaseUrl": "https://naveen-flix-api.vercel.app",
   "apiBackupUrls": [],
   "tamilMvBaseUrl": "https://www.1tamilmv.fr",
