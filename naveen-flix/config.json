@@ -1,10 +1,10 @@
 {
-  "latestVersionCode": 42,
-  "latestVersionName": "1.46",
+  "latestVersionCode": 43,
+  "latestVersionName": "1.47",
   "minSupportedVersionCode": 21,
   "forceUpdate": false,
   "apkUrl": "https://github.com/naveenmathi/public-pages/releases/latest/download/naveenflix.apk",
-  "changelog": "• Netflix-style Homepage & Landscape Active Card Previews\n• Full-screen Background Trailers with Swipe/D-Pad Reveal & Volume Mute/Unmute\n• Hotstar-style Transparent Player Controls & Drag Scrubbing\n• 2-Color Monochrome Icons & Pure Black Menus",
+  "changelog": "• Landscape TV Left-Side Nav Rail + Sports Tab (Cricket, Football, Wrestling)\n• Top-Half Hero Unmuted Trailers & Top 10 Numbered Row\n• Netflix-Style Details Page (50% Transparent Bottom Panel, Overview/Episodes/Season Tabs)\n• Instant Continue Watching Playback & Client-Side YouTube Trailer Fallback with Redis Cache",
   "apiBaseUrl": "https://naveen-flix-api.vercel.app",
   "apiBackupUrls": [],
   "tamilMvBaseUrl": "https://www.1tamilmv.fr",
