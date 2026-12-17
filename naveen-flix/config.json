@@ -1,10 +1,10 @@
 {
-  "latestVersionCode": 44,
-  "latestVersionName": "1.48",
+  "latestVersionCode": 45,
+  "latestVersionName": "1.49",
   "minSupportedVersionCode": 21,
   "forceUpdate": false,
   "apkUrl": "https://github.com/naveenmathi/public-pages/releases/latest/download/naveenflix.apk",
-  "changelog": "• Landscape TV Left-Side Nav Rail + Sports Tab (Cricket, Football, Wrestling)\n• Top-Half Hero Unmuted Trailers & Top 10 Numbered Row\n• Netflix-Style Details Page (50% Transparent Bottom Panel, Overview/Episodes/Season Tabs)\n• Instant Continue Watching Playback & Client-Side YouTube Trailer Fallback with Redis Cache",
+  "changelog": "• Initial TV focus lands directly on first tile\n• Fixed D-pad Center after seek & 2s auto-hide seek HUD\n• Landscape Back confirmation toast (press twice to exit)\n• Instant player launch from tiles & multi-IP / CDN retry backoff",
   "apiBaseUrl": "https://naveen-flix-api.vercel.app",
   "apiBackupUrls": [],
   "tamilMvBaseUrl": "https://www.1tamilmv.fr",
