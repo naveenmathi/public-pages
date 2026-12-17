@@ -1,10 +1,10 @@
 {
-  "latestVersionCode": 45,
-  "latestVersionName": "1.49",
+  "latestVersionCode": 46,
+  "latestVersionName": "1.50",
   "minSupportedVersionCode": 21,
   "forceUpdate": false,
   "apkUrl": "https://github.com/naveenmathi/public-pages/releases/latest/download/naveenflix.apk",
-  "changelog": "• Initial TV focus lands directly on first tile\n• Fixed D-pad Center after seek & 2s auto-hide seek HUD\n• Landscape Back confirmation toast (press twice to exit)\n• Instant player launch from tiles & multi-IP / CDN retry backoff",
+  "changelog": "• Auto-hiding TV left menu + View All end-of-row tile\n• Hero trailer Mute & Pause controls with D-pad navigation\n• Pre-load SeekBar positioning & seek + rock-solid D-pad seek acceleration\n• Back hides player controls first; 2-press Back exits app cleanly\n• Search prioritizes preferred language & smoother trailer playback",
   "apiBaseUrl": "https://naveen-flix-api.vercel.app",
   "apiBackupUrls": [],
   "tamilMvBaseUrl": "https://www.1tamilmv.fr",
