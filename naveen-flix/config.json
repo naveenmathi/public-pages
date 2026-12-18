@@ -1,10 +1,10 @@
 {
-  "latestVersionCode": 47,
-  "latestVersionName": "1.51",
+  "latestVersionCode": 48,
+  "latestVersionName": "1.52",
   "minSupportedVersionCode": 21,
   "forceUpdate": false,
   "apkUrl": "https://github.com/naveenmathi/public-pages/releases/latest/download/naveenflix.apk",
-  "changelog": "• Auto-hiding TV left menu + View All end-of-row tile\n• Hero trailer Mute & Pause controls with D-pad navigation\n• Pre-load SeekBar positioning & seek + rock-solid D-pad seek acceleration\n• Back hides player controls first; 2-press Back exits app cleanly\n• Search prioritizes preferred language & smoother trailer playback",
+  "changelog": "• Mobile Portrait Player UI: Top-right Settings, single-tap center Play/Pause, Next/Time/SeekBar/Fullscreen row\n• Fixed Mobile Landscape Back → Portrait, background return to Player, no auto-resume, & notification Play/Pause sync\n• Fixed Mobile Portrait Home Search button\n• 15s/40s Video Load Failure Auto-Report & Usage Telemetry (14-day TTL + Admin Dashboard)",
   "apiBaseUrl": "https://naveen-flix-api.vercel.app",
   "apiBackupUrls": [],
   "tamilMvBaseUrl": "https://www.1tamilmv.fr",
