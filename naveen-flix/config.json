@@ -1,10 +1,10 @@
 {
-  "latestVersionCode": 48,
-  "latestVersionName": "1.52",
+  "latestVersionCode": 49,
+  "latestVersionName": "1.53",
   "minSupportedVersionCode": 21,
   "forceUpdate": false,
   "apkUrl": "https://github.com/naveenmathi/public-pages/releases/latest/download/naveenflix.apk",
-  "changelog": "• Mobile Portrait Player UI: Top-right Settings, single-tap center Play/Pause, Next/Time/SeekBar/Fullscreen row\n• Fixed Mobile Landscape Back → Portrait, background return to Player, no auto-resume, & notification Play/Pause sync\n• Fixed Mobile Portrait Home Search button\n• 15s/40s Video Load Failure Auto-Report & Usage Telemetry (14-day TTL + Admin Dashboard)",
+  "changelog": "• Smooth spinning red loader arc across Splash, Home, Search, Topic & Downloads\n• Live YT.Player hero trailer cross-fade with backdrop fallback (no black top half or white YT spinner)\n• Instant reusable nav-rail skeleton, single loader, fast DPAD_RIGHT recovery & no blank screens\n• Cross-screen row label placement above headings, 10-tile row cap + View All, LIFO progressive image loading\n• Skip Intro / Recap / Credits button (TheIntroDB v2 + IntroDB fallback), instant back exit & in-app TV voice search",
   "apiBaseUrl": "https://naveen-flix-api.vercel.app",
   "apiBackupUrls": [],
   "tamilMvBaseUrl": "https://www.1tamilmv.fr",
