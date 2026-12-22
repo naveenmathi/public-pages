@@ -1,10 +1,10 @@
 {
-  "latestVersionCode": 50,
-  "latestVersionName": "1.54",
+  "latestVersionCode": 51,
+  "latestVersionName": "1.55",
   "minSupportedVersionCode": 21,
   "forceUpdate": false,
   "apkUrl": "https://github.com/naveenmathi/public-pages/releases/latest/download/naveenflix.apk",
-  "changelog": "• Fix Continue Watching long-press menu stacking/dismiss bug & clear all combined seasons together\n• Enlarged TV left menu with side labels + top-left Menu icon when collapsed\n• Combine all seasons of a series into a single Continue Watching tile with season tag\n• Direct resume only from Continue Watching; other tiles open Details with Resume progress bar\n• System PiP on app exit (phone & supported TVs) + phone swipe-down mini-player over episodes\n• Proper gear Settings icon, mono/duo-tone icons across app & Prev/Next episode button swap",
+  "changelog": "• Auto-select seasons on DPAD focus (no DPAD_CENTER needed) while keeping focus on the season tab\n• DPAD_UP from episodes lands on the currently selected season tab & ignores stale season loads\n• Moving between rows on Home, Movies, Shows, etc. resets focus to the first tile\n• DPAD_LEFT from the hero Mute button now opens the left nav bar\n• Defer trailer WebView on new/uncached shows for instant DPAD responsiveness & preserve episode focus on metadata load",
   "apiBaseUrl": "https://naveen-flix-api.vercel.app",
   "apiBackupUrls": [],
   "tamilMvBaseUrl": "https://www.1tamilmv.fr",
