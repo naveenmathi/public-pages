@@ -1,10 +1,10 @@
 {
-  "latestVersionCode": 49,
-  "latestVersionName": "1.53",
+  "latestVersionCode": 50,
+  "latestVersionName": "1.54",
   "minSupportedVersionCode": 21,
   "forceUpdate": false,
   "apkUrl": "https://github.com/naveenmathi/public-pages/releases/latest/download/naveenflix.apk",
-  "changelog": "• Smooth spinning red loader arc across Splash, Home, Search, Topic & Downloads\n• Live YT.Player hero trailer cross-fade with backdrop fallback (no black top half or white YT spinner)\n• Instant reusable nav-rail skeleton, single loader, fast DPAD_RIGHT recovery & no blank screens\n• Cross-screen row label placement above headings, 10-tile row cap + View All, LIFO progressive image loading\n• Skip Intro / Recap / Credits button (TheIntroDB v2 + IntroDB fallback), instant back exit & in-app TV voice search",
+  "changelog": "• Fix Continue Watching long-press menu stacking/dismiss bug & clear all combined seasons together\n• Enlarged TV left menu with side labels + top-left Menu icon when collapsed\n• Combine all seasons of a series into a single Continue Watching tile with season tag\n• Direct resume only from Continue Watching; other tiles open Details with Resume progress bar\n• System PiP on app exit (phone & supported TVs) + phone swipe-down mini-player over episodes\n• Proper gear Settings icon, mono/duo-tone icons across app & Prev/Next episode button swap",
   "apiBaseUrl": "https://naveen-flix-api.vercel.app",
   "apiBackupUrls": [],
   "tamilMvBaseUrl": "https://www.1tamilmv.fr",
