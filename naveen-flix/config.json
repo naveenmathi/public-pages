@@ -1,10 +1,10 @@
 {
-  "latestVersionCode": 55,
-  "latestVersionName": "1.59",
+  "latestVersionCode": 56,
+  "latestVersionName": "1.60",
   "minSupportedVersionCode": 21,
   "forceUpdate": false,
   "apkUrl": "https://github.com/naveenmathi/public-pages/releases/latest/download/naveenflix.apk",
-  "changelog": "• New Option 03 3D geometric N icon, TV banner, and NAVEEN FLIX wordmark across Mobile, TV & Web\n• Fixed 4K/source badge reset when switching between Torrent and Fast streams or episodes",
+  "changelog": "• Restored classic NaveenFlix logo & font\n• Added top-right player quality + source symbol badge (4K/1080p/720p + Magnet/Bolt)\n• Simplified Profile menu: Update first, Torrent Settings, 1-word labels, PiP & Devices sub-popups\n• Added Refresh button left of Download/Saved",
   "apiBaseUrl": "https://naveen-flix-api.vercel.app",
   "apiBackupUrls": [],
   "tamilMvBaseUrl": "https://www.1tamilmv.fr",
