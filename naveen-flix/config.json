@@ -1,10 +1,10 @@
 {
-  "latestVersionCode": 52,
-  "latestVersionName": "1.56",
+  "latestVersionCode": 53,
+  "latestVersionName": "1.57",
   "minSupportedVersionCode": 21,
   "forceUpdate": false,
   "apkUrl": "https://github.com/naveenmathi/public-pages/releases/latest/download/naveenflix.apk",
-  "changelog": "• Fixed ANR/15s freeze on resume by removing lock contention during telemetry network sync\n• Fixed RejectedExecutionException force close when MainActivity relaunches during bootstrap/load\n• Fixed ForegroundServiceDidNotStartInTimeException force close on Player exit/background transitions\n• Optimized TorrServer RAM-aware caching, sync settings, tracker cleanup & seamless CDN→Torrent switching (up to 100+ Mbps)\n• Added Torrent Cache & Device Storage progress bars in Profile → Torrent Settings\n• Updated Profile menu & top-right Refresh button, plus search filter inside Torrent Picker",
+  "changelog": "• Added top-right player quality + source symbol badge (Magnet / Bolt)\n• Simplified Profile menu: Update first, Torrent Settings, 1-word labels, PiP & Devices sub-popups\n• Added Refresh button left of Download/Saved (syncs watch history + refreshes catalog)\n• Added Torrent Cache & Device Storage bars and Torrent Picker search filter",
   "apiBaseUrl": "https://naveen-flix-api.vercel.app",
   "apiBackupUrls": [],
   "tamilMvBaseUrl": "https://www.1tamilmv.fr",
