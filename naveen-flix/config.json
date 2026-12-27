@@ -1,10 +1,10 @@
 {
-  "latestVersionCode": 58,
-  "latestVersionName": "1.62",
+  "latestVersionCode": 60,
+  "latestVersionName": "1.64",
   "minSupportedVersionCode": 21,
   "forceUpdate": false,
   "apkUrl": "https://github.com/naveenmathi/public-pages/releases/latest/download/naveenflix.apk",
-  "changelog": "• Added Phone tile touch tic sound & Saved Delete All + confirmation popup\n• Unified Torrent Picker with Play + ⋮ menu (Download, Webtor.io, Open Magnet, Copy Magnet)\n• Synced Saved button label across Phone, TV & Web",
+  "changelog": "• Fixed crash on Android 8.1 / API 27 TV boxes (PlayerActivity SeekBar.setMaxHeight & DetailActivity child parent crash)\n• Restored smooth GPU-accelerated RenderThread spinning orbital loader (splash, pages, tiles & player buffering ring)\n• Fixed Overview screen initial focus (always opens on Overview with Resume / Play Episode 1 / Play Fullscreen focused)\n• Fixed Torrent Picker DPAD down from Close button (goes to first chip -> Search -> first item) & crisp white Search focus highlight",
   "apiBaseUrl": "https://naveen-flix-api.vercel.app",
   "apiBackupUrls": [],
   "tamilMvBaseUrl": "https://www.1tamilmv.fr",
