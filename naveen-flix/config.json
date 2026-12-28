@@ -1,10 +1,10 @@
 {
-  "latestVersionCode": 60,
-  "latestVersionName": "1.64",
+  "latestVersionCode": 61,
+  "latestVersionName": "1.65",
   "minSupportedVersionCode": 21,
   "forceUpdate": false,
   "apkUrl": "https://github.com/naveenmathi/public-pages/releases/latest/download/naveenflix.apk",
-  "changelog": "• Fixed crash on Android 8.1 / API 27 TV boxes (PlayerActivity SeekBar.setMaxHeight & DetailActivity child parent crash)\n• Restored smooth GPU-accelerated RenderThread spinning orbital loader (splash, pages, tiles & player buffering ring)\n• Fixed Overview screen initial focus (always opens on Overview with Resume / Play Episode 1 / Play Fullscreen focused)\n• Fixed Torrent Picker DPAD down from Close button (goes to first chip -> Search -> first item) & crisp white Search focus highlight",
+  "changelog": "• Combined Overview & Episodes into a single view with Cast above Seasons & Episodes (TV & mobile)\n• True 50-per-page episode pagination with underlined range tabs (1–50, 51–100, ...) fixing long-series freezes\n• Fixed episode DPAD focus restore when returning from Season/Page tabs\n• Fixed hidden focus points, moved External Player & Download to main action row, smooth scroll centering & pagination edge traps\n• Auto-resume countdown cancels immediately on any key press or touch/move\n• Fixed Player bottom-right Settings button DPAD navigation & scroll-faded Back arrow\n• Fixed ExoPlayer embedded torrent subtitle tracks & live cue rendering\n• Added seekbar thumbnail previews with coverage overlay, low-RAM TV optimizations, 4K/DV codec guard & red play icon z-order fix",
   "apiBaseUrl": "https://naveen-flix-api.vercel.app",
   "apiBackupUrls": [],
   "tamilMvBaseUrl": "https://www.1tamilmv.fr",
