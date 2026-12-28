@@ -1,10 +1,10 @@
 {
-  "latestVersionCode": 62,
-  "latestVersionName": "1.66",
+  "latestVersionCode": 63,
+  "latestVersionName": "1.67",
   "minSupportedVersionCode": 21,
   "forceUpdate": false,
   "apkUrl": "https://github.com/naveenmathi/public-pages/releases/latest/download/naveenflix.apk",
-  "changelog": "• Renamed all remaining UI \"CDN\" labels and buttons to \"FAST\" across TV, Mobile, and Web",
+  "changelog": "• Trailer pause preference now persists across tiles and screens (Home & Detail)\n• Tapping any tile on mobile immediately updates the hero landscape backdrop and blocks stray background focus overrides",
   "apiBaseUrl": "https://naveen-flix-api.vercel.app",
   "apiBackupUrls": [],
   "tamilMvBaseUrl": "https://www.1tamilmv.fr",
