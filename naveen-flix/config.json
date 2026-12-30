@@ -1,10 +1,10 @@
 {
-  "latestVersionCode": 63,
-  "latestVersionName": "1.67",
+  "latestVersionCode": 64,
+  "latestVersionName": "1.68",
   "minSupportedVersionCode": 21,
   "forceUpdate": false,
   "apkUrl": "https://github.com/naveenmathi/public-pages/releases/latest/download/naveenflix.apk",
-  "changelog": "• Trailer pause preference now persists across tiles and screens (Home & Detail)\n• Tapping any tile on mobile immediately updates the hero landscape backdrop and blocks stray background focus overrides",
+  "changelog": "• Fixed tile focus expansion, red border highlight, metadata & hero swap on TV and mobile (replaced always-visible contentOverlayHost guard with inlineOverview.isShowing())\n• Top 10 Today (#1–#10) and Trending Movies (#11+) no longer show duplicate movies in TV/landscape mode",
   "apiBaseUrl": "https://naveen-flix-api.vercel.app",
   "apiBackupUrls": [],
   "tamilMvBaseUrl": "https://www.1tamilmv.fr",
