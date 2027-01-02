@@ -1,10 +1,10 @@
 {
-  "latestVersionCode": 64,
-  "latestVersionName": "1.68",
+  "latestVersionCode": 65,
+  "latestVersionName": "1.69",
   "minSupportedVersionCode": 21,
   "forceUpdate": false,
   "apkUrl": "https://github.com/naveenmathi/public-pages/releases/latest/download/naveenflix.apk",
-  "changelog": "• Fixed tile focus expansion, red border highlight, metadata & hero swap on TV and mobile (replaced always-visible contentOverlayHost guard with inlineOverview.isShowing())\n• Top 10 Today (#1–#10) and Trending Movies (#11+) no longer show duplicate movies in TV/landscape mode",
+  "changelog": "• Trailer Mute/Unmute and Pause/Autoplay preferences now sync to your profile across Web, Windows, Mobile & TV\n• Paused trailers skip loading completely\n• Added Trailer Audio & Autoplay toggles in the Profile menu\n• Clear divider separating embedded and online subtitles",
   "apiBaseUrl": "https://naveen-flix-api.vercel.app",
   "apiBackupUrls": [],
   "tamilMvBaseUrl": "https://www.1tamilmv.fr",
